@@ -1,0 +1,43 @@
+# Resources
+
+Adresy kursowe zachowano historycznie; nie potwierdzono ich dostępności ani aktualności. Prywatną paczkę kursową wydzielono poza repozytorium.
+
+- <https://github.com/torvalds/linux>
+- <http://debian.uz/debian-cd/10.3.0/amd64/iso-cd/debian-10.3.0-amd64-netinst.iso>
+- <https://ubuntu.com/download/desktop>
+- <https://www.kali.org/>
+- <https://blackarch.org/>
+- <https://www.parrotsec.org/>
+- <https://www.whonix.org/>
+- <https://tails.boum.org/>
+- <https://itbiznes.pl/oprogramowanie/nowy-polski-gnome/>
+- <https://wiki.ubuntu.com/PolonizacjaUbuntu>
+- <https://ohmyz.sh/>
+- <https://linux.die.net/man/>
+- <https://www.astrouw.edu.pl/~jskowron/pracownia/komendy/>
+- <https://pixelozaa.wordpress.com/podstawowe-komendy-linuxa/>
+- <https://wiki.debian.org/SourcesList>
+- <https://www.openvim.com/>
+- <https://www.freecodecamp.org/news/vim-beginners-guide/>
+- <https://danielmiessler.com/p/vim/>
+- <https://www.linode.com/docs/guides/differences-between-grep-sed-awk/>
+- <https://arstechnica.com/gadgets/2021/08/linux-bsd-command-line-101-using-awk-sed-and-grep-in-the-terminal/>
+- <https://overthewire.org/wargames/bandit/>
+- <https://http.kali.org/kali>
+- <https://archive.kali.org/archive-key.asc>
+- <https://www.pfsense.org/>
+- <http://localhost>
+- <http://localhost/>
+- <http://localhost/fdsafasdfas>
+- <https://github.com/SpiderLabs/owasp-modsecurity-crs>
+- <https://github.com/coreruleset/coreruleset>
+- <https://Debian/>
+- <https://debian/>
+- <https://github.com/rebootuser/LinEnum>
+- <https://download.virtualbox.org/virtualbox/6.0.14/VirtualBox-6.0.14-133895-Win.exe>
+- <https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.1.0-amd64-netinst.iso>
+- <https://www.debian.org/>
+- <https://loremipsum.io>
+- <https://en.wikipedia.org/wiki/Debian>
+- <https://www.computerhope.com/unix/utar.htm>
+- <https://github.com/SpiderLabs/owasp-modsecurity-crs.git>

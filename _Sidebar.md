@@ -1,0 +1,15 @@
+# Navigation
+
+- [Home](docs/index.md)
+- [Learning Path](LEARNING-PATH.md)
+- [01 — Introduction to Linux](docs/01-introduction/index.md)
+- [02 — CLI Fundamentals](docs/02-cli/index.md)
+- [03 — Users & Permissions](docs/03-users-permissions/index.md)
+- [04 — Networking & System Management](docs/04-network-system/index.md)
+- [05 — Services & Hardening](docs/05-services-hardening/index.md)
+- [06 — Bash Scripting](docs/06-bash/index.md)
+- [07 — Host Security](docs/07-host-security/index.md)
+- [08 — Network Security](docs/08-network-security/index.md)
+- [Laboratoria](docs/labs/index.md)
+- [Projekt](docs/projects/linux-final-project.md)
+- [Reference](docs/reference/index.md)
