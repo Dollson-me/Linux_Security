@@ -13,19 +13,19 @@ Desktop/secret.txt. Verify that the file was created with the command Is
 Desktop.
 
 3. Try to copy the content of the shadow file to secret.txt with the command
-cp /etc/shadow N/Desktop/secret.txt. Note the permission error.
+cp /etc/shadow ~/Desktop/secret.txt. Note the permission error.
 
 4. Print the content of secret.txt with the command cat Desktop/secret.txt and
 note that it is Still empty.
 
 5. Print the permissions of the shadow file with the command
-Is -1 /etc/ I grep shadow.
+ls -l /etc/ | grep shadow.
 Why did you get a permission denied message?
 
 6. Switch to the user root with the command su —
 
 7. Print the permissions of the cp binary with the command
-Is -1 /usr/bin I grep -w ”cp”
+ls -l /usr/bin | grep -w ”cp”
 Note that it does not use SUID.
 
 8. Set a SUID on the cp binary to allow its execution with root permissions.
@@ -55,6 +55,7 @@ user and running the command chmod 755 /usr/bin/cp.
 5. Scroll to the bottom of the file and add your user in the following format:
 
 <user> ALL=(ALL:ALL)ALL
+
 Add it below the root configuration.
 Save the file and Close it.
 
