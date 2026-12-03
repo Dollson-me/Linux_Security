@@ -6,7 +6,27 @@
 20–30 min. Cron Security Vulnerability. Oryginalna misja: skonfigurować cykliczne zadanie i wykorzystać błędne uprawnienia skryptu, by ominąć ochronę pliku.
 
 ## Task 1 — Create a Crontab Task
-W oryginalnym scenariuszu skrypt `/tmp/greeting.sh` jest okresowo wykonywany; nieprawidłowa własność/prawa pozwalają innej tożsamości modyfikować treść. `crontab -e` edytuje harmonogram, `crontab -l` go wyświetla. Wykonanie przez cron można potwierdzić nieszkodliwym komunikatem, np. z notatek:
+1.Open the terminal.
+2.Use the command nano /tmp/greeting.sh to create the script file "greeting.sh" in the /tmp directory.
+3. Write the following commands in the file:
+
+```bash
+#!/bin/bash
+me=$(whoami)
+echo "It works as $me" > /tmp/crontabout.txt
+```
+Save and exit the file.
+
+4.Use the command chmod 777 /tmp/greeting.sh to assign all file permissions to everyone
+5.Use the command crontab -e to invoke the crontab editor selector. Type 1 and press Enter to select the nano editor
+6. Scroll to the bottom of the file and write the following line:
+/tmp/greeting.sh
+Save and exit the file.
+Note: The five asterisks mean that the script will execute every minute
+7. Use the command Is /tmp/ , wait for 60 seconds, and execute the command
+again. Note that the file "crontabOutput.txt was created.
+8. Print the contents of the file using the command cat /tmp/crontabOutput.txt.
+
 
 ```bash
 #!/bin/bash
