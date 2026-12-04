@@ -1,18 +1,12 @@
 # Linux Security — Knowledge Base
 
-Samodzielna wiki techniczna: Linux, CLI, konta i uprawnienia, sieć, usługi, Bash, hardening, laboratoria i projekt. Polecenia historyczne oraz poprawki są rozróżniane. Pracuj w izolowanym homelabie.
+Wiedza: Linux, CLI, konta i uprawnienia, sieć, usługi, Bash, hardening.
 
-## Start
+## Learning Path
 
-- [Indeks wiki](docs/index.md)
 - [Learning Path](LEARNING-PATH.md)
-- [Wszystkie laboratoria](docs/labs/index.md)
-- [Final Project](docs/projects/linux-final-project.md)
-- [Command Reference](docs/reference/commands.md)
-- [Original Commands](docs/reference/original-commands.md)
-- [Glossary](docs/reference/glossary.md)
 
-## Rozdziały
+## Knowledge Base
 
 - [01 — Introduction to Linux](docs/01-introduction/index.md)
 - [02 — CLI Fundamentals](docs/02-cli/index.md)
@@ -23,7 +17,7 @@ Samodzielna wiki techniczna: Linux, CLI, konta i uprawnienia, sieć, usługi, Ba
 - [07 — Host Security](docs/07-host-security/index.md)
 - [08 — Network Security](docs/08-network-security/index.md)
 
-## Laboratoria
+## [Laboratories](docs/labs/index.md)
 
 ### Introduction to Linux
 
@@ -79,6 +73,20 @@ Samodzielna wiki techniczna: Linux, CLI, konta i uprawnienia, sieć, usługi, Ba
 - [LNX-08-L3 — Configure ModSecurity](docs/labs/lnx-08-l3.md)
 - [LNX-08-L4 — SSL Encryption](docs/labs/lnx-08-l4.md)
 
+
+## Final Project
+
+[Final Project](docs/projects/linux-final-project.md)
+
+## References
+
+- [Command Reference](docs/reference/commands.md)
+- [Original Commands](docs/reference/original-commands.md)
+- [Glossary](docs/reference/glossary.md)
+- [Protocols & Ports](docs/05-services-hardening/common-services.md)
+- [Tools & Software](docs/reference/tools.md)
+- [Resources](docs/reference/resources.md)
+
 ## Programy i narzędzia
 
 | Programy i technologie | Zastosowanie |
@@ -107,50 +115,3 @@ Samodzielna wiki techniczna: Linux, CLI, konta i uprawnienia, sieć, usługi, Ba
 | CMatrix | Demonstracja instalacji pakietu |
 | OverTheWire Bandit | Ćwiczenia CLI |
 
-## Linki kursowe i dokumentacja
-
-Adresy historyczne, mogą wymagać aktualizacji; prywatny link do paczki materiałów nie jest publikowany.
-
-- <https://github.com/torvalds/linux>
-- <http://debian.uz/debian-cd/10.3.0/amd64/iso-cd/debian-10.3.0-amd64-netinst.iso>
-- <https://ubuntu.com/download/desktop>
-- <https://www.kali.org/>
-- <https://blackarch.org/>
-- <https://www.parrotsec.org/>
-- <https://www.whonix.org/>
-- <https://tails.boum.org/>
-- <https://itbiznes.pl/oprogramowanie/nowy-polski-gnome/>
-- <https://wiki.ubuntu.com/PolonizacjaUbuntu>
-- <https://ohmyz.sh/>
-- <https://linux.die.net/man/>
-- <https://www.astrouw.edu.pl/~jskowron/pracownia/komendy/>
-- <https://pixelozaa.wordpress.com/podstawowe-komendy-linuxa/>
-- <https://wiki.debian.org/SourcesList>
-- <https://www.openvim.com/>
-- <https://www.freecodecamp.org/news/vim-beginners-guide/>
-- <https://danielmiessler.com/p/vim/>
-- <https://www.linode.com/docs/guides/differences-between-grep-sed-awk/>
-- <https://arstechnica.com/gadgets/2021/08/linux-bsd-command-line-101-using-awk-sed-and-grep-in-the-terminal/>
-- <https://overthewire.org/wargames/bandit/>
-- <https://http.kali.org/kali>
-- <https://archive.kali.org/archive-key.asc>
-- <https://www.pfsense.org/>
-- <http://localhost>
-- <http://localhost/>
-- <http://localhost/fdsafasdfas>
-- <https://github.com/SpiderLabs/owasp-modsecurity-crs>
-- <https://github.com/coreruleset/coreruleset>
-- <https://Debian/>
-- <https://debian/>
-- <https://github.com/rebootuser/LinEnum>
-- <https://download.virtualbox.org/virtualbox/6.0.14/VirtualBox-6.0.14-133895-Win.exe>
-- <https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.1.0-amd64-netinst.iso>
-- <https://www.debian.org/>
-- <https://loremipsum.io>
-- <https://en.wikipedia.org/wiki/Debian>
-- <https://www.computerhope.com/unix/utar.htm>
-- <https://github.com/SpiderLabs/owasp-modsecurity-crs.git>
-
-## Użycie
-
-GitHub renderuje Markdown bez instalacji dodatkowych narzędzi. Opcjonalnie `python -m pip install mkdocs` i `mkdocs serve` w katalogu repo.
