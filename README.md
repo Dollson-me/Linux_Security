@@ -23,7 +23,7 @@ Wiedza: Linux, CLI, konta i uprawnienia, sieć, usługi, Bash, hardening.
 - [LNX-01-L2 — Debian Installation](docs/labs/lnx-01-l2.md)
 - [LNX-01-L3 — GNOME DE Installation](docs/labs/lnx-01-l3.md)
 - [LNX-01-L4 — Graphical Apps](docs/labs/lnx-01-l4.md)
-- 
+
 - [LNX-02-L1 — System Information](docs/labs/lnx-02-l1.md)
 - [LNX-02-L2 — Moving Files in the File System](docs/labs/lnx-02-l2.md)
 - [LNX-02-L3 — Editing Files](docs/labs/lnx-02-l3.md)
